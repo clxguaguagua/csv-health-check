@@ -57,3 +57,6 @@ A conversational summary highlighting:
 - Very large files (>100 MB) may be slow
 - Does not perform data *cleaning* — only inspection and reporting
 - Duplicate detection is exact-match only (no fuzzy matching)
+
+## Demo Video
+https://www.youtube.com/watch?v=GkOTUBR2zqQ
